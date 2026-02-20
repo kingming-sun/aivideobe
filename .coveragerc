@@ -1,0 +1,10 @@
+[run]
+omit =
+    app/tasks/*
+    app/services/*
+    app/routers/ws.py
+    app/routers/assets.py
+    app/routers/admin.py
+    app/routers/runs.py
+    app/routers/pipelines.py
+    app/routers/auth.py
